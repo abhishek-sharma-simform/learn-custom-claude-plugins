@@ -1,0 +1,41 @@
+{
+  "name": "abhishek-plugins",
+  "version": "1.0.0",
+  "description": "Abhishek's collection of Claude Code plugins",
+  "owner": {
+    "name": "Abhishek Sharma"
+  },
+  "plugins": [
+    {
+      "name": "my-first-plugin",
+      "version": "1.0.0",
+      "description": "A greeting plugin to learn the basics",
+      "author": {
+        "name": "Abhishek Sharma"
+      },
+      "keywords": ["greeting", "starter", "basics"],
+      "skills": ["greet"],
+      "source": "./my-first-plugin"
+    },
+    {
+      "name": "react-productivity-toolkit",
+      "version": "2.0.0",
+      "description": "A senior React engineer in your terminal: reviews React/TypeScript code, hunts performance bottlenecks, and writes Conventional Commit messages. Built for React teams to improve code quality, performance, and developer productivity.",
+      "author": {
+        "name": "Abhishek Sharma"
+      },
+      "keywords": [
+        "react",
+        "typescript",
+        "code-review",
+        "performance",
+        "hooks",
+        "conventional-commits",
+        "productivity"
+      ],
+      "commands": ["react-code-review", "react-smart-commit"],
+      "skills": ["react-performance-analyzer"],
+      "source": "./react-productivity-toolkit"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "name": "react-productivity-toolkit",
+  "description": "A senior React engineer in your terminal: reviews React/TypeScript code, hunts performance bottlenecks, and writes Conventional Commit messages. Built for React teams to improve code quality, performance, and developer productivity.",
+  "version": "2.0.0",
+  "license": "MIT",
+  "author": {
+    "name": "Abhishek Sharma"
+  },
+  "keywords": [
+    "react",
+    "typescript",
+    "code-review",
+    "performance",
+    "hooks",
+    "conventional-commits",
+    "productivity"
+  ],
+  "engines": {
+    "claude-code": ">=1.0.0"
+  },
+  "commands": [
+    {
+      "name": "react-code-review",
+      "description": "Perform a comprehensive senior-level React code review on a file",
+      "path": "commands/react-code-review.md"
+    },
+    {
+      "name": "react-smart-commit",
+      "description": "Generate professional Conventional Commit messages from staged changes or the working diff",
+      "path": "commands/react-smart-commit.md"
+    }
+  ],
+  "skills": [
+    {
+      "name": "react-performance-analyzer",
+      "description": "Analyze React components for performance bottlenecks — unnecessary re-renders, missing React.memo/useMemo/useCallback, expensive render-time computation, unoptimized lists, missing keys, and state updates that trigger wasteful renders. Also covers React 18 and React 19 patterns.",
+      "path": "skills/react-performance-analyzer/SKILL.md"
+    }
+  ]
+}
